@@ -1,0 +1,132 @@
+{
+  "generatedAt": "2026-05-05T21:07:36.829Z",
+  "totalTargeted": 30,
+  "metadataMissing": 1,
+  "logo": {
+    "success": 21,
+    "coverage": 0.724,
+    "bySource": {
+      "wikidata-logo": 11,
+      "edu-icon": 10
+    }
+  },
+  "photo": {
+    "success": 18,
+    "coverage": 0.621,
+    "bySource": {
+      "wikidata-p18": 14,
+      "wikipedia-pageimage": 4
+    },
+    "licenses": {
+      "CC BY-SA 4.0": 3,
+      "CC BY 3.0": 1,
+      "CC0": 2,
+      "CC BY-SA 3.0": 7,
+      "Public domain": 2,
+      "CC BY 2.0": 1,
+      "CC BY-SA 2.0": 1,
+      "CC BY 4.0": 1
+    }
+  },
+  "unmatched": {
+    "noLogo": [
+      {
+        "unitid": 126012,
+        "name": "The Wright Institute",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 138655,
+        "name": "Interactive College of Technology-Chamblee",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 156860,
+        "name": "Hopkinsville Community College",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 208433,
+        "name": "College of Hair Design Careers",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 216311,
+        "name": "Talmudical Yeshiva of Philadelphia",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 233082,
+        "name": "Southside College of Health Sciences",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 440828,
+        "name": "Oregon State University-Cascades Campus",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 448248,
+        "name": "Mountainland Technical College",
+        "status": "no-source-matched"
+      }
+    ],
+    "noPhoto": [
+      {
+        "unitid": 126012,
+        "name": "The Wright Institute",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 138655,
+        "name": "Interactive College of Technology-Chamblee",
+        "status": "process-failed"
+      },
+      {
+        "unitid": 166805,
+        "name": "Massachusetts School of Barbering",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 185572,
+        "name": "Monmouth University",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 208433,
+        "name": "College of Hair Design Careers",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 216311,
+        "name": "Talmudical Yeshiva of Philadelphia",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 223463,
+        "name": "Remington College-Dallas Campus",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 233082,
+        "name": "Southside College of Health Sciences",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 242149,
+        "name": "ICPR Junior College-Mayaguez",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 461917,
+        "name": "Paul Mitchell the School-Indianapolis",
+        "status": "no-source-matched"
+      },
+      {
+        "unitid": 483009,
+        "name": "American College of Healthcare and Technology",
+        "status": "no-source-matched"
+      }
+    ]
+  }
+}
