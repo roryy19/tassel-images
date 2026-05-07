@@ -1,0 +1,16 @@
+# tassel-images CDN repo — only ship the campus/ webp files.
+# Everything else (review HTML, decisions JSON, coverage reports) belongs in
+# the main app repo, not here.
+
+# Coverage / manifest / review artifacts produced by scripts
+coverage-report.json
+manifest-photos.json
+manifest-logos.json
+review.html
+manual-override.html
+
+# Decision and override JSON dumps from the review tools
+photo-decisions.json
+photo-decisions-*.json
+manual-overrides.json
+rejected-photos.json
